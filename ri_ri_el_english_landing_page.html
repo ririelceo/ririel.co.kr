@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RiRiEL — Probiotic Skincare for Balanced, Calm Skin</title>
+  <meta name="description" content="RiRiEL is a probiotic, fermentation‑powered skincare brand focused on the skin microbiome: balance, calming, and a healthy glow." />
+  <meta property="og:title" content="RiRiEL — Probiotic Skincare for Balanced, Calm Skin" />
+  <meta property="og:description" content="Fermentation‑powered formulas with probiotics and soothing actives for resilient, radiant skin." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0e7f6a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230e7f6a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='serif' font-weight='700' font-size='28' fill='white'%3ER%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root{
+      --bg: #f6faf8;
+      --bg-2:#ffffff;
+      --fg: #0a332d;
+      --muted:#486b62;
+      --brand:#0e7f6a; /* deep green-teal */
+      --brand-2:#5ad4b5; /* mint accent */
+      --ring: rgba(14,127,106,.3);
+      --card: #ffffff;
+      --shadow: 0 1px 2px rgba(0,0,0,.06), 0 6px 24px rgba(14,127,106,.08);
+      --radius: 16px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;scroll-behavior:smooth}
+    body{font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji;
+      color:var(--fg); background:linear-gradient(180deg, var(--bg), #f0fbf6 30%, var(--bg));}
+    a{color:var(--brand); text-decoration:none}
+    img{max-width:100%; display:block}
+    .container{max-width:1160px; margin:auto; padding:0 20px}
+    header{position:sticky; top:0; z-index:50; backdrop-filter:saturate(180%) blur(8px); background:rgba(246,250,248,.8); border-bottom:1px solid rgba(14,127,106,.08)}
+    .nav{display:flex; gap:20px; align-items:center; justify-content:space-between; padding:14px 0}
+    .brand{display:flex; gap:10px; align-items:center; font-weight:800; letter-spacing:.5px}
+    .brand-badge{width:34px; height:34px; border-radius:12px; background:radial-gradient(100% 100% at 30% 30%, var(--brand-2), var(--brand)); display:grid; place-items:center; box-shadow:var(--shadow)}
+    .brand-badge svg{width:20px; height:20px; fill:#fff}
+    nav a{padding:8px 10px; border-radius:10px}
+    nav a:hover{background:rgba(14,127,106,.1)}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:12px 18px; border-radius:999px; border:1px solid rgba(14,127,106,.2); background:#fff; color:var(--fg); box-shadow:var(--shadow); font-weight:600}
+    .btn.primary{background:var(--brand); color:#fff; border-color:transparent}
+    .btn:hover{transform:translateY(-1px)}
+    .hero{position:relative; overflow:hidden}
+    .hero-inner{display:grid; grid-template-columns:1.1fr .9fr; gap:36px; align-items:center; padding:64px 0}
+    .hero h1{font-size:clamp(28px, 4.6vw, 56px); line-height:1.05; margin:0 0 16px}
+    .hero p.lead{font-size:clamp(16px, 1.6vw, 20px); color:var(--muted); margin:0 0 22px}
+    .hero-art{position:relative; aspect-ratio:1/1; border-radius:24px; background:conic-gradient(from 180deg at 50% 50%, #e9fff7, #f8fffb, #e9fff7); border:1px solid rgba(14,127,106,.12); box-shadow:var(--shadow);}
+    .hero-bubbles{position:absolute; inset:6%; border-radius:20px; background: radial-gradient(120px 120px at 70% 20%, rgba(90,212,181,.25), transparent 60%), radial-gradient(140px 140px at 20% 80%, rgba(14,127,106,.2), transparent 60%);}
+    .hero-product{position:absolute; inset:12%; border-radius:18px; background:linear-gradient(180deg, #fff, #f4fffb); display:grid; place-items:center; border:1px solid rgba(14,127,106,.1)}
+    .hero-product .bottle{width:min(70%, 320px); height:auto; filter:drop-shadow(0 12px 24px rgba(0,0,0,.12))}
+
+    .badges{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:18px 0 0}
+    .badge{display:flex; align-items:center; gap:10px; background:var(--card); border:1px solid rgba(14,127,106,.12); padding:10px 12px; border-radius:12px; box-shadow:var(--shadow)}
+    .badge svg{width:18px; height:18px; fill:var(--brand)}
+
+    .section{padding:72px 0}
+    .section h2{font-size:clamp(22px,3.2vw,36px); margin:0 0 8px}
+    .section p.sub{color:var(--muted); margin:0 0 28px}
+
+    .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
+    .card{background:var(--card); border:1px solid rgba(14,127,106,.12); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); display:flex; flex-direction:column}
+    .card-hero{aspect-ratio: 4/3; background:linear-gradient(180deg,#f5fffb,#ebfff7); display:grid; place-items:center; border-bottom:1px solid rgba(14,127,106,.08)}
+    .card-hero svg{width:46%; height:auto}
+    .card-body{padding:18px}
+    .pill{display:inline-block; font-size:12px; padding:6px 10px; border-radius:999px; background:rgba(14,127,106,.08); color:var(--brand); font-weight:700; letter-spacing:.4px}
+    .klist{margin:12px 0 0; padding:0 0 0 18px; color:var(--muted)}
+
+    .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:26px}
+    .callout{background:linear-gradient(180deg, #ffffff, #f3fffb); border:1px solid rgba(14,127,106,.14); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow)}
+    .callout strong{color:var(--brand)}
+
+    .routine{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+    .step{background:var(--card); border:1px solid rgba(14,127,106,.12); border-radius:14px; padding:16px; text-align:center; box-shadow:var(--shadow)}
+    .step svg{width:36px; height:36px; margin-bottom:8px; fill:var(--brand)}
+
+    .testimonials{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    .quote{background:var(--card); border:1px solid rgba(14,127,106,.12); border-radius:16px; padding:18px; box-shadow:var(--shadow)}
+    .quote p{margin:0}
+
+    details{border:1px solid rgba(14,127,106,.16); border-radius:12px; background:#fff; padding:14px 16px}
+    details+details{margin-top:10px}
+    summary{cursor:pointer; font-weight:700; color:var(--fg)}
+
+    form{display:grid; gap:12px}
+    input, textarea{width:100%; border-radius:12px; border:1px solid rgba(14,127,106,.24); padding:12px 14px; background:#fff; outline:none}
+    input:focus, textarea:focus{box-shadow:0 0 0 4px var(--ring); border-color:var(--brand)}
+
+    footer{background:#0f1918; color:#eaf6f2; padding:36px 0; margin-top:72px}
+    footer a{color:#a6f0dd}
+
+    @media (max-width: 980px){
+      .hero-inner{grid-template-columns:1fr; padding:42px 0}
+      .badges{grid-template-columns:1fr 1fr}
+      .cards{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .routine{grid-template-columns:repeat(2,1fr)}
+      .testimonials{grid-template-columns:1fr}
+    }
+    @media (prefers-reduced-motion: reduce){
+      *{transition:none !important; animation:none !important}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img" aria-label="RiRiEL mark"><path d="M6.5 17c3.8-2.2 6.2-5.6 6.2-9.1 0-1.7-.6-3.2-1.6-4.5 3.6 1 6.4 4.1 6.4 7.9 0 4.5-3.6 8.2-8.2 8.2-1.2 0-2.4-.3-3.4-.8 0 0 .6-.7.6-1.7z"/></svg>
+        </div>
+        <span>RiRiEL</span>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#science">Science</a>
+        <a href="#routine">Routine</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div>
+        <h1>Probiotic skincare for <span style="color:var(--brand)">balanced</span>, calm, glowy skin.</h1>
+        <p class="lead">RiRiEL formulates with fermentation‑powered probiotics and soothing actives to support your skin’s microbiome and barrier—so sensitivity goes down and radiance goes up.</p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap">
+          <a href="#products" class="btn primary">Shop Bestsellers</a>
+          <a href="#science" class="btn">Learn the Science</a>
+        </div>
+        <div class="badges" role="list" aria-label="Trust badges">
+          <div class="badge" role="listitem"><svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.4 7 .9-5 5 1.2 7L12 18l-6.3 3.3 1.2-7-5-5 7-.9L12 2z"/></svg> Dermatologist tested</div>
+          <div class="badge" role="listitem"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1016 0A8 8 0 004 12zm8-6a6 6 0 11-.001 12.001A6 6 0 0112 6z"/></svg> Hypoallergenic</div>
+          <div class="badge" role="listitem"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 4h12l-1 9H7L6 4zM9 20v-6m6 6v-6"/></svg> Fermentation‑powered</div>
+          <div class="badge" role="listitem"><svg viewBox="0 0 24 24"><path d="M12 2C8 4 6 7 6 11s2 7 6 11c4-4 6-7 6-11s-2-7-6-9zm0 12a3 3 0 110-6 3 3 0 010 6z"/></svg> Sensitive‑skin friendly</div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-bubbles"></div>
+        <div class="hero-product">
+          <!-- Replace this SVG with a product photo if desired -->
+          <svg class="bottle" viewBox="0 0 200 460" role="img" aria-label="RiRiEL bottle placeholder" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0%" stop-color="#dff9f0"/>
+                <stop offset="100%" stop-color="#baf0dc"/>
+              </linearGradient>
+            </defs>
+            <rect x="60" y="20" width="80" height="60" rx="14" fill="#0e7f6a"/>
+            <rect x="50" y="80" width="100" height="320" rx="26" fill="url(#g)" stroke="#0e7f6a" stroke-opacity=".15"/>
+            <rect x="62" y="160" width="76" height="120" rx="10" fill="#fff" opacity=".9"/>
+            <text x="100" y="220" text-anchor="middle" font-size="16" font-family="ui-sans-serif,system-ui" fill="#0e7f6a" font-weight="700">RiRiEL</text>
+            <text x="100" y="242" text-anchor="middle" font-size="10" font-family="ui-sans-serif,system-ui" fill="#0e7f6a">Probiotic Serum</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section" id="products">
+    <div class="container">
+      <h2>Our bestsellers</h2>
+      <p class="sub">Targeted formulas that respect the microbiome while delivering visible results.</p>
+      <div class="cards">
+        <!-- Serum -->
+        <article class="card" aria-labelledby="serum-title">
+          <div class="card-hero" aria-hidden="true">
+            <svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+              <rect x="68" y="24" width="64" height="24" rx="6" fill="#0e7f6a"/>
+              <rect x="56" y="48" width="88" height="82" rx="14" fill="#e9fff7" stroke="#0e7f6a22"/>
+              <rect x="64" y="74" width="72" height="36" rx="8" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="pill">Brighten · Strengthen</span>
+            <h3 id="serum-title" style="margin:10px 0 8px">Bifida First Tone‑Up Serum (150 ml)</h3>
+            <p style="margin:0 0 10px; color:var(--muted)">Daily brightening serum with <strong>Bifida Ferment</strong>, <strong>Galactomyces</strong>, <strong>Niacinamide</strong>, and <strong>Panthenol</strong> to reinforce the barrier and even tone.</p>
+            <ul class="klist">
+              <li>Supports a healthy microbiome & barrier function</li>
+              <li>Soft tone‑up finish without cast; makeup‑friendly</li>
+              <li>Fragrance‑free, sensitive‑skin friendly</li>
+            </ul>
+            <div style="display:flex; gap:10px; margin-top:14px">
+              <a href="#contact" class="btn primary" aria-label="Inquire about Bifida First Tone-Up Serum">Inquire</a>
+              <a href="#science" class="btn" aria-label="See the science behind the serum">See science</a>
+            </div>
+          </div>
+        </article>
+        <!-- Mist -->
+        <article class="card" aria-labelledby="mist-title">
+          <div class="card-hero" aria-hidden="true">
+            <svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+              <rect x="78" y="28" width="44" height="90" rx="12" fill="#e9fff7" stroke="#0e7f6a22"/>
+              <circle cx="100" cy="40" r="4" fill="#0e7f6a"/>
+              <path d="M130 50c12 0 22 10 22 22s-10 22-22 22" stroke="#0e7f6a55" stroke-width="6" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="pill">Soothe · Hydrate</span>
+            <h3 id="mist-title" style="margin:10px 0 8px">Lacto Relief Calming Mist (100 ml)</h3>
+            <p style="margin:0 0 10px; color:var(--muted)">Ultra‑fine mist with <strong>Lactobacillus ferments</strong> and <strong>Panthenol</strong> to instantly relieve dryness and visible redness.</p>
+            <ul class="klist">
+              <li>0.3‑sec micro‑bursts for an even, soft veil</li>
+              <li>Makeup‑safe hydration anytime</li>
+              <li>Alcohol‑free; comfortable on sensitive skin</li>
+            </ul>
+            <div style="display:flex; gap:10px; margin-top:14px">
+              <a href="#contact" class="btn primary" aria-label="Inquire about Lacto Relief Calming Mist">Inquire</a>
+              <a href="#routine" class="btn">How to use</a>
+            </div>
+          </div>
+        </article>
+        <!-- Mask -->
+        <article class="card" aria-labelledby="mask-title">
+          <div class="card-hero" aria-hidden="true">
+            <svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+              <rect x="40" y="26" width="120" height="108" rx="16" fill="#e9fff7" stroke="#0e7f6a22"/>
+              <circle cx="90" cy="72" r="10" fill="#fff"/>
+              <circle cx="130" cy="72" r="10" fill="#fff"/>
+              <path d="M76 104c16 10 32 10 48 0" stroke="#0e7f6a55" stroke-width="6" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="pill">Balance · Comfort</span>
+            <h3 id="mask-title" style="margin:10px 0 8px">Probiotics Balancing Mask (25 ml x 1)</h3>
+            <p style="margin:0 0 10px; color:var(--muted)">A breathable, cotton‑soft sheet mask soaked in probiotic essences to rebalance upset skin and boost visible glow in 10–15 minutes.</p>
+            <ul class="klist">
+              <li>Microbiome‑minded: comfort first, then glow</li>
+              <li>Non‑sticky finish; great pre‑makeup</li>
+              <li>Fragrance‑free, daily‑friendly</li>
+            </ul>
+            <div style="display:flex; gap:10px; margin-top:14px">
+              <a href="#contact" class="btn primary" aria-label="Inquire about Probiotics Balancing Mask">Inquire</a>
+              <a href="#science" class="btn">Why probiotics?</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Science -->
+  <section class="section" id="science">
+    <div class="container grid-2">
+      <div>
+        <h2>The microbiome, simply explained</h2>
+        <p class="sub">Your skin hosts a living ecosystem of microorganisms. A balanced microbiome helps maintain a strong barrier, steady hydration, and visible calm.</p>
+        <div class="callout">
+          <p style="margin:0 0 6px"><strong>Balance matters:</strong> a healthy state often looks like beneficial microbes outnumbering opportunistic ones (roughly 80:20). Stress, harsh routines, and pollution may tip that balance.</p>
+          <p style="margin:10px 0 0">RiRiEL formulas pair <strong>probiotic ferments</strong> with <strong>barrier‑loving actives</strong> (Niacinamide, Panthenol, etc.) to support a resilient, comfortable complexion.</p>
+        </div>
+        <ul class="klist" style="margin-top:16px">
+          <li><strong>Ferments</strong> deliver bio‑available fractions from beneficial bacteria</li>
+          <li><strong>Barrier actives</strong> replenish and help reduce TEWL for plumper‑looking skin</li>
+          <li><strong>Gentle bases</strong> minimize fragrance and potential irritants</li>
+        </ul>
+      </div>
+      <div class="callout">
+        <h3 style="margin:0 0 8px">Key ingredients at a glance</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px">
+          <div><strong>Bifida Ferment</strong><br/><span style="color:var(--muted)">helps strengthen feel of skin</span></div>
+          <div><strong>Galactomyces</strong><br/><span style="color:var(--muted)">refines look of tone & texture</span></div>
+          <div><strong>Niacinamide</strong><br/><span style="color:var(--muted)">brightening, barrier‑support</span></div>
+          <div><strong>Panthenol</strong><br/><span style="color:var(--muted)">calming, moisture retention</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Routine -->
+  <section class="section" id="routine">
+    <div class="container">
+      <h2>How to build your RiRiEL routine</h2>
+      <p class="sub">Use daily for best results. Patch‑test first if you’re new to actives.</p>
+      <div class="routine">
+        <div class="step">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M7 6h10M9 18h6"/></svg>
+          <div><strong>1. Cleanse</strong><br/><span style="color:var(--muted)">gentle, low‑pH</span></div>
+        </div>
+        <div class="step">
+          <svg viewBox="0 0 24 24"><path d="M8 3h8v4H8zM6 7h12l-1 14H7z"/></svg>
+          <div><strong>2. Tone</strong><br/><span style="color:var(--muted)">balance skin</span></div>
+        </div>
+        <div class="step">
+          <svg viewBox="0 0 24 24"><path d="M8 2h8v6H8zM6 8h12v12H6z"/></svg>
+          <div><strong>3. Serum</strong><br/><span style="color:var(--muted)">Bifida First Tone‑Up</span></div>
+        </div>
+        <div class="step">
+          <svg viewBox="0 0 24 24"><path d="M5 8l6-2v12l-6-2M13 12h7"/></svg>
+          <div><strong>4. Mist</strong><br/><span style="color:var(--muted)">Lacto Relief as needed</span></div>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:18px">
+        <strong>Weekly boost:</strong> apply the <em>Probiotics Balancing Mask</em> 2–3×/week for extra comfort and glow.
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2>Loved by sensitive‑skin users</h2>
+      <p class="sub">Early testers share their experience.</p>
+      <div class="testimonials">
+        <div class="quote"><p>“Calmed my redness without any sting. Feather‑light but hydrating.”</p><p style="margin-top:8px; color:var(--muted)">— J., Seoul</p></div>
+        <div class="quote"><p>“My makeup sits better after the serum—no pilling, just glow.”</p><p style="margin-top:8px; color:var(--muted)">— H., Tokyo</p></div>
+        <div class="quote"><p>“Sheet mask feels like soft cotton. Skin looks fresh, not sticky.”</p><p style="margin-top:8px; color:var(--muted)">— A., London</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compliance / Global -->
+  <section class="section" id="global">
+    <div class="container grid-2">
+      <div>
+        <h2>Ready for global markets</h2>
+        <p class="sub">We design with international compliance and quality in mind.</p>
+        <ul class="klist">
+          <li>Packaging and INCI in English; multilingual support available</li>
+          <li>Preparing for <strong>MoCRA</strong> (US) and <strong>CPNP</strong> (EU) registrations</li>
+          <li>Fragrance‑free, cruelty‑free formulations</li>
+        </ul>
+      </div>
+      <div class="callout">
+        <h3 style="margin:0 0 8px">Wholesale & partnerships</h3>
+        <p style="margin:0 0 10px">Retailers, distributors, and clinics—let’s connect. We provide product training, merchandising assets, and co‑marketing support.</p>
+        <a class="btn primary" href="#contact">Contact our team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <h2>Frequently asked questions</h2>
+      <p class="sub">Quick answers about formulas and usage.</p>
+      <details>
+        <summary>Is RiRiEL safe for sensitive skin?</summary>
+        <p style="margin:10px 0 0">All products are formulated without fragrance and are dermatologist tested. However, every skin is unique—please patch‑test before full use.</p>
+      </details>
+      <details>
+        <summary>Can I use the serum day and night?</summary>
+        <p style="margin:10px 0 0">Yes. Apply after toner on clean skin. Follow with sunscreen in the daytime.</p>
+      </details>
+      <details>
+        <summary>What’s special about probiotic ferments?</summary>
+        <p style="margin:10px 0 0">Ferments provide bio‑derived fractions that help support a balanced look and feel of the skin while keeping textures lightweight and elegant.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container grid-2">
+      <div>
+        <h2>Get in touch</h2>
+        <p class="sub">For orders, partnerships, or press inquiries, send us a note. We’ll reply within 2–3 business days.</p>
+        <form onsubmit="openMailto(event)">
+          <label>
+            <span style="display:block; font-weight:700; margin-bottom:6px">Name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            <span style="display:block; font-weight:700; margin-bottom:6px">Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span style="display:block; font-weight:700; margin-bottom:6px">Message</span>
+            <textarea name="message" rows="5" placeholder="Tell us how we can help" required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send message</button>
+          <p style="color:var(--muted); font-size:14px; margin:8px 0 0">No account is created. This opens your email app with a pre‑filled message.</p>
+        </form>
+      </div>
+      <div class="callout">
+        <h3 style="margin:0 0 8px">RiRiEL Co., Ltd.</h3>
+        <p style="margin:0">Ulsan, Republic of Korea<br/>Global distribution partners in JP · VN · UK</p>
+        <p style="margin:12px 0 0">Email: <a href="mailto:hello@ririel.example">hello@ririel.example</a></p>
+        <p style="margin:6px 0 0">Instagram: <a href="#">@ririel.official</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap">
+      <div>&copy; <span id="year"></span> RiRiEL. All rights reserved.</div>
+      <div style="display:flex; gap:12px">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Update footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Open a mailto with form values
+    function openMailto(e){
+      e.preventDefault();
+      const form = e.target.closest('form');
+      const name = encodeURIComponent(form.name.value.trim());
+      const email = encodeURIComponent(form.email.value.trim());
+      const message = encodeURIComponent(form.message.value.trim());
+      const subject = `Website inquiry — ${name}`;
+      const body = `Name: ${name}%0AEmail: ${email}%0A%0A${message}`;
+      window.location.href = `mailto:hello@ririel.example?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
